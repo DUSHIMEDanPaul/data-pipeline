@@ -1,0 +1,5 @@
+{
+  "name": "ETL Architect & Simulator",
+  "description": "A visual playground to design, simulate, and generate code for Python + SQL ETL pipelines. Learn the concepts of Extract, Transform, and Load interactively.",
+  "requestFramePermissions": []
+}
